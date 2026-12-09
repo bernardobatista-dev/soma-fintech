@@ -21,4 +21,4 @@ Painel de finanças pessoais construído a partir do protótipo do Figma. A vis�
 
 - O painel usa Tailwind CSS e estilos personalizados em src/estilos.css. O navegador carrega o CSS já compilado de css/estilos.css. Se você mudar o visual, use npm run build:css para atualizar esse arquivo. Na primeira compilação, instale as dependências com npm ci.
 
-- As licenças de distribuição do Tailwind CSS e da fonte Inter acompanham os respectivos arquivos em css/ e assets/fonts/.
+- As licenças de distribuição do Tailwind CSS e da fonte Inter acompanham os respectivos arquivos em css/ e images/fonts/.

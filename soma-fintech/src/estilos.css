@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: Inter;
-  src: url('../assets/fonts/inter-latin.woff2') format('woff2');
+  src: url('../images/fonts/inter-latin.woff2') format('woff2');
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -53,7 +53,7 @@
   .panel { background: #fff; border: 1px solid var(--line); border-radius: 1.15rem; }
   .balance-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 1.15rem; color: #f7fbf2; background: linear-gradient(112deg,#104638 0%,#104638 45%,#20513c 74%,#42693b 100%); }
   .balance-card::after { content: ''; position: absolute; pointer-events: none; inset: 0; z-index: -1; background: linear-gradient(90deg,#104638 0%,rgba(16,70,56,.99) 23%,rgba(16,70,56,.80) 42%,rgba(16,70,56,.09) 67%,transparent 100%); }
-  .engraving { position: absolute; z-index: -2; top: -20%; bottom: -33%; right: -28%; width: 91%; background: url('../assets/gravura-soma.png') center / contain no-repeat; transform: rotate(-12deg); }
+  .engraving { position: absolute; z-index: -2; top: -20%; bottom: -33%; right: -28%; width: 91%; background: url('../images/gravura-soma.png') center / contain no-repeat; transform: rotate(-12deg); }
   .balance-content { padding: 1.8rem 2rem; min-height: 16.9rem; }
   .balance-heading { font-size: .94rem; color: #e3f1e5; }
   .balance-heading h2 { font-size: 1rem; font-weight: 530; letter-spacing: -.018em; }
