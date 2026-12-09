@@ -1,0 +1,13 @@
+{
+  "name": "soma-fintech",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Painel financeiro responsivo desenvolvido para o projeto Fintech da FIAP.",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.cjs -i ./src/estilos.css -o ./css/estilos.css --minify",
+    "dev:css": "tailwindcss -c tailwind.config.cjs -i ./src/estilos.css -o ./css/estilos.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#104b3e">
+  <title>Soma | Visão geral</title>
+  <meta name="description" content="Painel financeiro demonstrativo com saldo consolidado, contas bancárias e histórico de transações.">
+  <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/painel.js" defer></script>
+</head>
+<body class="font-sans text-tinta antialiased">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V5.5A1.5 1.5 0 0 0 17.5 4H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6"/><path d="M21 12h-4a2 2 0 1 0 0 4h4"/><path d="M17 14h.01"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.4-7 10-7 10 7 10 7-3.4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.6 5.1A11 11 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-3.1 4M6.1 6.1A20 20 0 0 0 2 12s3.5 7 10 7c1.6 0 3.2-.4 4.6-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+      <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h8m4 0h6M3 17h3m4 0h11"/><circle cx="13" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 4h3l2.3 10.5a2 2 0 0 0 2 1.5h8.5a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></symbol>
+      <symbol id="i-money" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 10h18m-13 5h4"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 10 1.7-4.2A2 2 0 0 1 8.5 4.5h7a2 2 0 0 1 1.8 1.3L19 10m-15 7v2m16-2v2"/><rect x="3" y="10" width="18" height="7" rx="2"/><path d="M7 13.5h1m8 0h1"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Zm12 1h2a2.5 2.5 0 0 1 0 5h-2M3 21h16M7 4v2m4-3v3"/></symbol>
+      <symbol id="i-health" viewBox="0 0 24 24"><path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5V4Z"/></symbol>
+      <symbol id="i-food" viewBox="0 0 24 24"><path d="M5 3v5a3 3 0 0 0 6 0V3M8 3v18m11 0V3c-3 2-4 5-4 10h4"/></symbol>
+  
+  </svg>
+  <header class="topbar">
+    <div class="shell topbar-inner flex flex-wrap items-center">
+      <a class="brand inline-flex items-center" href="#visao-geral" aria-label="Soma, início"><span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M7 19 20 8h12L19 19z"/><path d="M7 26 20 15h12L19 26z"/><path d="m7 33 13-11h12L19 33z"/></g></svg></span><span class="brand-word">soma</span></a>
+      <nav class="navigation flex items-center" aria-label="Navegação principal">
+        <a href="#visao-geral" aria-current="location">Visão geral</a>
+        <a href="#contas">Contas</a>
+        <a href="#transacoes">Transações</a>
+      </nav>
+      <div class="profile ml-auto flex items-center gap-3">
+        <span class="avatar" aria-hidden="true">B</span><span>Bernardo</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell" id="conteudo">
+    <section id="visao-geral" aria-labelledby="titulo-painel">
+      <div class="intro flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+        <div>
+          <p class="greeting">Olá, Bernardo</p>
+          <h1 id="titulo-painel">Visão geral</h1>
+        </div>
+        <p class="snapshot-date inline-flex items-center gap-2"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg><time datetime="2026-10-07">07 de outubro de 2026</time></p>
+      </div>
+
+      <div class="summary-grid grid gap-5 lg:grid-cols-[1.4fr_1fr]">
+        <section class="balance-card" aria-labelledby="titulo-saldo">
+          <div class="engraving" aria-hidden="true"></div>
+          <div class="balance-content relative flex h-full flex-col items-start">
+            <div class="balance-heading flex items-center gap-3">
+              <span class="wallet-icon"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-wallet"></use></svg></span>
+              <h2 id="titulo-saldo">Saldo total</h2>
+            </div>
+            <div class="balance-value-row flex items-center gap-2 sm:gap-4">
+              <p class="balance-value"><span class="amount"><span class="revealed"><span class="currency">R$</span> 16.330,50</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></p>
+              <button class="eye-button enhanced" id="toggle-values" type="button" aria-label="Ocultar valores" title="Ocultar valores">
+                <svg class="icon revealed" aria-hidden="true" focusable="false"><use href="#i-eye"></use></svg><svg class="icon concealed" aria-hidden="true" focusable="false"><use href="#i-eye-off"></use></svg>
+              </button>
+            </div>
+            <p class="balance-note inline-flex items-center gap-2"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg>Saldo de 4 contas</p>
+          </div>
+        </section>
+
+        <section id="contas" class="accounts-card panel" aria-labelledby="titulo-contas">
+          <div class="accounts-heading flex items-center justify-between">
+            <h2 id="titulo-contas">Minhas contas</h2>
+            <span class="accounts-caption">Saldo por banco</span>
+          </div>
+          <ul class="accounts">
+              <li class="account-row flex items-center justify-between gap-3">
+                <span class="flex items-center gap-3"><span class="bank-token bank-inter" aria-hidden="true">inter</span><span>Inter</span></span>
+                <span class="amount"><span class="revealed">R$ 5.025,60</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span>
+              </li>
+              <li class="account-row flex items-center justify-between gap-3">
+                <span class="flex items-center gap-3"><span class="bank-token bank-nu" aria-hidden="true">nu</span><span>Nubank</span></span>
+                <span class="amount"><span class="revealed">R$ 7.520,40</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span>
+              </li>
+              <li class="account-row flex items-center justify-between gap-3">
+                <span class="flex items-center gap-3"><span class="bank-token bank-c6" aria-hidden="true">C6</span><span>C6 Bank</span></span>
+                <span class="amount"><span class="revealed">R$ 2.180,70</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span>
+              </li>
+              <li class="account-row flex items-center justify-between gap-3">
+                <span class="flex items-center gap-3"><span class="bank-token bank-itau" aria-hidden="true">itaú</span><span>Itaú</span></span>
+                <span class="amount"><span class="revealed">R$ 1.603,80</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span>
+              </li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section id="transacoes" class="transactions-panel panel" aria-labelledby="titulo-transacoes">
+      <div class="activity-head flex flex-wrap items-center justify-between gap-3">
+        <h2 id="titulo-transacoes">Transações recentes</h2>
+        <button type="button" id="export-csv" class="action-button enhanced inline-flex items-center gap-2"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>Exportar CSV</button>
+      </div>
+      <div class="toolbar enhanced flex flex-col gap-3 sm:flex-row sm:items-center">
+        <label class="search-control"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-search"></use></svg>
+          <span class="sr-only">Pesquisar transações</span>
+          <input type="search" id="search" autocomplete="off" placeholder="Buscar transação">
+        </label>
+        <label class="filter-control"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-filter"></use></svg>
+          <span class="sr-only">Filtrar por categoria</span>
+          <select id="category">
+            <option value="">Todas as categorias</option>
+                  <option value="Alimentação">Alimentação</option>
+                  <option value="Receitas">Receitas</option>
+                  <option value="Saúde">Saúde</option>
+                  <option value="Transporte">Transporte</option>
+          </select>
+          <svg class="icon select-chevron" aria-hidden="true" focusable="false"><use href="#i-down"></use></svg>
+        </label>
+      </div>
+      <table class="transactions-table w-full">
+        <caption class="sr-only">Histórico de movimentações de outubro de 2026. Valores positivos são entradas e negativos são saídas.</caption>
+        <thead><tr><th scope="col">Descrição</th><th scope="col">Categoria</th><th scope="col">Conta</th><th scope="col">Data</th><th scope="col" class="value-cell">Valor</th></tr></thead>
+        <tbody>
+              <tr class="transaction" data-cents="-18645">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-sand"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-cart"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Mercado Central</span><span class="method">Compra no débito</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-food">Alimentação</span></td>
+                <td class="bank-cell">Inter</td>
+                <td class="date-cell"><time datetime="2026-10-07">07 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell"><span class="amount"><span class="revealed">− R$ 186,45</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+              <tr class="transaction" data-cents="385000">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-mint"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-money"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Estúdio Horizonte</span><span class="method">Pix recebido</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-income">Receitas</span></td>
+                <td class="bank-cell">Nubank</td>
+                <td class="date-cell"><time datetime="2026-10-07">07 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell credit"><span class="amount"><span class="revealed">+ R$ 3.850,00</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+              <tr class="transaction" data-cents="-2890">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-lilac"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-car"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Corrida por aplicativo</span><span class="method">Pix enviado</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-transport">Transporte</span></td>
+                <td class="bank-cell">C6 Bank</td>
+                <td class="date-cell"><time datetime="2026-10-06">06 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell"><span class="amount"><span class="revealed">− R$ 28,90</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+              <tr class="transaction" data-cents="-2450">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-peach"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-coffee"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Café da Praça</span><span class="method">Compra no débito</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-food">Alimentação</span></td>
+                <td class="bank-cell">Itaú</td>
+                <td class="date-cell"><time datetime="2026-10-05">05 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell"><span class="amount"><span class="revealed">− R$ 24,50</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+              <tr class="transaction" data-cents="-6720">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-rose"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-health"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Farmácia do Bairro</span><span class="method">Compra no débito</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-health">Saúde</span></td>
+                <td class="bank-cell">Inter</td>
+                <td class="date-cell"><time datetime="2026-10-04">04 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell"><span class="amount"><span class="revealed">− R$ 67,20</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+              <tr class="transaction" data-cents="-4870">
+                <th scope="row" class="description-cell">
+                  <div class="merchant flex items-center gap-3">
+                    <span class="merchant-icon tone-sand"><svg class="icon " aria-hidden="true" focusable="false"><use href="#i-food"></use></svg></span>
+                    <span class="merchant-copy"><span class="merchant-name">Delivery de jantar</span><span class="method">Pix enviado</span></span>
+                  </div>
+                </th>
+                <td class="category-cell"><span class="tag tag-food">Alimentação</span></td>
+                <td class="bank-cell">Nubank</td>
+                <td class="date-cell"><time datetime="2026-10-02">02 out<span class="date-year">. 2026</span></time></td>
+                <td class="value-cell"><span class="amount"><span class="revealed">− R$ 48,70</span><span class="concealed"><span aria-hidden="true">••••••</span><span class="sr-only">Valor oculto</span></span></span></td>
+              </tr>
+        </tbody>
+      </table>
+      <div id="no-results" class="empty-state" hidden>
+        <strong>Nenhuma transação encontrada</strong>
+        <button type="button" id="clear-filters">Limpar filtros</button>
+      </div>
+      <div class="table-footer flex flex-wrap items-center justify-between gap-2">
+        <span id="result-count" aria-live="polite" aria-atomic="true">6 transações</span>
+        <span>Valores em reais (BRL)</span>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer shell flex flex-wrap items-center justify-between gap-2">
+    <span>Soma · Projeto Fintech FIAP</span><span>Dados fictícios para demonstração</span>
+  </footer>
+</body>
+</html>
